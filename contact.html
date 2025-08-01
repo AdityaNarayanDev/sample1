@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Spirals of Biodiversity</title>
+
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <!-- nav bar -->
+  <header class="navbar">
+    <div class="logo">Spirals<span>Nature</span></div>
+    <nav>
+      <ul>
+        <li><a href="sample.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- contact form box -->
+  <div class="container">
+    <h1>Get in Touch</h1>
+
+    <!-- form submit via formsubmit.co -->
+    <form action="https://formsubmit.co/risptathagat7153@gmail.com" method="POST" class="contact-form">
+
+      <!-- no captcha please -->
+      <input type="hidden" name="_captcha" value="false" />
+
+      <!-- where to go after submitting -->
+      <input type="hidden" name="_next" value="thankyou.html" />
+
+      <!-- form fields -->
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!-- alt contact options -->
+    <div class="contact-info">
+      <h2>Other ways to reach us</h2>
+      <p>Email: spiralsbiodiversity@gmail.com</p>
+      <p>Find us on Facebook, Instagram, or Phone</p>
+    </div>
+  </div>
+
+  <!-- page footer -->
+  <footer>
+    <p>2025 Spirals of Biodiversity. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
